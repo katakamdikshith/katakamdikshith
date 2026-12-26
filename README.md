@@ -1,84 +1,181 @@
+
+<!-- ================= HEADER ================= -->
+
 <div align="center">
 
-# Hi, I'm Dikshith Chary Katakam 👋
+# Hi 👋, I'm Dikshith Katakam
 
-### Java Backend Developer | Computer Science Engineering Student
+### Java Backend Developer | B.Tech CSE Student
 
-Building scalable REST APIs and backend applications with **Java, Spring Boot, Hibernate/JPA, and MySQL**.
+Building backend applications with Java, Spring Boot and MySQL.
 
-[![GitHub](https://img.shields.io/badge/GitHub-katakamdikshith-181717?style=flat&logo=github)](https://github.com/katakamdikshith)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/your-linkedin-handle)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+Developer;REST+API+Development;Building+Real-World+Projects" alt="Typing SVG" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%"/>
 
 </div>
 
----
+<!-- ================= ABOUT ME ================= -->
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a 3rd-year B.Tech Computer Science Engineering student focused on **backend development** and clean software architecture. I enjoy turning real-world requirements into well-structured REST APIs, working with relational databases, and continuously strengthening my core Java and problem-solving skills.
+Hello! I'm **Dikshith Katakam**, a third-year B.Tech Computer Science and Engineering student passionate about Java Backend Development.
 
-- 🎓 **Education:** B.Tech in Computer Science & Engineering (3rd Year)
-- 💻 **Focus:** Java Backend Development, RESTful APIs, Database Design
-- 🎯 **Goal:** Build production-ready backend systems and master advanced backend concepts
-- 🤝 **Open to:** Internships, backend developer roles, and collaborative Java/Spring Boot projects
-
----
-
-### 🛠️ Technical Stack
-
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | Java, SQL, HTML, CSS, JavaScript |
-| **Backend & Frameworks** | Spring Boot, Spring Data JPA, Hibernate, REST APIs, Swagger / OpenAPI |
-| **Database** | MySQL |
-| **Tools & Platforms** | Git, GitHub, Maven, Postman, IntelliJ IDEA / Eclipse, Tomcat |
+- 🎓 Pursuing B.Tech in Computer Science and Engineering.
+- 💻 Focused on Java Backend Development.
+- 🚀 Interested in building scalable backend applications.
+- 🔧 Working with Java, Spring Boot, Hibernate and MySQL.
+- 🌱 Continuously learning backend technologies and software development concepts.
+- 🎯 Aspiring Java Backend Developer.
 
 ---
 
-### 🏗️ Featured Projects
+<!-- ================= TECH STACK ================= -->
 
-#### 🏘️ Gated Community Management System
-A role-based backend application designed to streamline residential community operations and complaint tracking.
-- **Tech:** Java, Spring Boot, Spring Data JPA, MySQL, REST APIs
-- **Key Features:** Resident and President role management, complaint registration, status lifecycle tracking, and custom DTO mappings.
+## 🛠️ Tech Stack
 
-#### 🎓 Student Management System
-A comprehensive backend service for managing student records, parent details, and academic marks.
-- **Tech:** Java, Spring Boot, Spring Data JPA, Hibernate, MySQL, Swagger
-- **Key Features:** Full CRUD operations, parent & marks management, DTO pattern, custom exception handling, and interactive API documentation with Swagger.
+### Programming Languages
 
-#### 🎵 Music Player Application
-A console-based Java application built to strengthen core OOP concepts, data structures, and programming logic.
-- **Tech:** Core Java
-- **Key Features:** Modular console interface demonstrating object-oriented design and collection handling.
+<p>
+<img src="https://skillicons.dev/icons?i=java,mysql" height="50" />
+</p>
 
-#### 📂 Other Repositories
-- **[Book-Library](https://github.com/katakamdikshith/Book-Library)** — Java application for library management.
-- **[Thomas-Travels](https://github.com/katakamdikshith/Thomas-Travels)** — Java project practicing core programming and business logic.
+### Backend Technologies
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=spring,hibernate" height="50" />
+</p>
 
-### 📚 Currently Learning
+### Database
 
-- **Spring Security** — Authentication & Authorization (JWT / OAuth2)
-- **Microservices** — Distributed Backend Architecture
-- **Apache Kafka** — Event-Driven Systems
-- **AWS** — Cloud Fundamentals & Deployment
-- **Data Structures & Algorithms (DSA)** — Problem Solving & Optimization
-- **Thymeleaf** — Server-Side UI Development
+<p>
+<img src="https://skillicons.dev/icons?i=mysql" height="50" />
+</p>
 
 ---
 
-### 📊 GitHub Activity
+<!-- ================= BACKEND SKILLS ================= -->
+
+## ⚙️ Backend Development Skills
+
+<table>
+<tr>
+<td width="50%">
+
+### Core Java
+- Object-Oriented Programming
+- Collections Framework
+- Exception Handling
+- Multithreading
+- Java 8 Features
+- Stream API
+
+</td>
+<td width="50%">
+
+### Spring Backend
+- Spring Boot
+- Spring MVC
+- Spring Data JPA
+- Hibernate ORM
+- JDBC
+- REST API Development
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### API & Database Development
+
+- CRUD Operations
+- HTTP Methods & Status Codes
+- DTO and Entity Mapping
+- MySQL Database Integration
+- Request and Response Handling
+- API Documentation with Swagger
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 Featured Projects
+
+### 1. Local Area Complaint Management System
+
+**Technologies:** Java | Spring Boot | MySQL | REST APIs
+
+- Developed a backend application for managing local area complaints.
+- Implemented complaint submission and retrieval functionalities.
+- Designed REST APIs for resident and area admin operations.
+- Implemented complaint status management.
+
+### 2. Smart Bank Management System
+
+**Technologies:** Java | Spring Boot | MySQL
+
+- Developed a banking management application.
+- Worked on backend application functionality.
+- Focused on structured application development and database operations.
+
+---
+
+<!-- ================= TOOLS ================= -->
+
+## 🔧 Tools & Technologies
+
+<p align="left">
+<a href="https://git-scm.com/">
+<img src="https://skillicons.dev/icons?i=git" height="50" alt="Git"/>
+</a>
+<a href="https://github.com/">
+<img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub"/>
+</a>
+<a href="https://www.postman.com/">
+<img src="https://skillicons.dev/icons?i=postman" height="50" alt="Postman"/>
+</a>
+<a href="https://www.eclipse.org/">
+<img src="https://skillicons.dev/icons?i=eclipse" height="50" alt="Eclipse"/>
+</a>
+<a href="https://www.mysql.com/products/workbench/">
+<img src="https://skillicons.dev/icons?i=mysql" height="50" alt="MySQL"/>
+</a>
+</p>
+
+**Additional Tools:** Swagger | MySQL Workbench
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🤝 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/katakamdikshith">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/katakamdikshith/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto: katakamdikshith@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=katakamdikshith&show_icons=true&theme=tokyonight&hide_border=true" alt="Dikshith's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=katakamdikshith&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150" />
-</div>
 
----
+### 💻 Code. Learn. Build. Repeat.
 
-<div align="center">
-  <sub><i>Code • Learn • Build • Repeat</i></sub>
+<img src="https://komarev.com/ghpvc/?username=katakamdikshith&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+
 </div>
