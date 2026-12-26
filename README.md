@@ -1,17 +1,22 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ===================================================== -->
+<!--                  DIKSHITH KATAKAM                     -->
+<!--               GITHUB PROFILE README                   -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-# Hi 👋, I'm Dikshith Katakam
+# 👋 Hi, I'm Dikshith Katakam
 
 ### Java Backend Developer | B.Tech CSE Student
 
-Building backend applications with Java, Spring Boot and MySQL.
+**Building Backend Applications | Developing REST APIs | Learning Every Day**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+Developer;REST+API+Development;Building+Real-World+Projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+Developer;REST+API+Development;Building+Real+World+Projects" alt="Typing SVG" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%"/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C6FF,100:0072FF&height=3&section=header" width="100%"/>
 
 </div>
 
@@ -19,13 +24,14 @@ Building backend applications with Java, Spring Boot and MySQL.
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Dikshith Katakam**, a third-year B.Tech Computer Science and Engineering student passionate about Java Backend Development.
+Hello! I'm **Dikshith Katakam**, a third-year B.Tech Computer Science and Engineering student with a strong interest in Java Backend Development.
 
 - 🎓 Pursuing B.Tech in Computer Science and Engineering.
 - 💻 Focused on Java Backend Development.
-- 🚀 Interested in building scalable backend applications.
-- 🔧 Working with Java, Spring Boot, Hibernate and MySQL.
-- 🌱 Continuously learning backend technologies and software development concepts.
+- ☕ Working with Core Java and Spring Framework.
+- 🚀 Interested in developing backend applications and REST APIs.
+- 🗄️ Working with Hibernate, JPA, JDBC and MySQL.
+- 🌱 Continuously improving my programming and problem-solving skills.
 - 🎯 Aspiring Java Backend Developer.
 
 ---
@@ -36,20 +42,21 @@ Hello! I'm **Dikshith Katakam**, a third-year B.Tech Computer Science and Engine
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,mysql" height="50" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java" height="50" alt="Java"/>
+  <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="SQL"/>
 </p>
 
 ### Backend Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,hibernate" height="50" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,hibernate" height="50" alt="Spring and Hibernate"/>
 </p>
 
 ### Database
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" height="50" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="MySQL"/>
 </p>
 
 ---
@@ -60,40 +67,58 @@ Hello! I'm **Dikshith Katakam**, a third-year B.Tech Computer Science and Engine
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Core Java
+### ☕ Core Java
+
 - Object-Oriented Programming
 - Collections Framework
 - Exception Handling
 - Multithreading
 - Java 8 Features
 - Stream API
+- Method References
+- Optional Class
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Spring Backend
+### 🌱 Spring Technologies
+
 - Spring Boot
 - Spring MVC
 - Spring Data JPA
 - Hibernate ORM
 - JDBC
 - REST API Development
+- Dependency Injection
+- CRUD Operations
 
 </td>
 </tr>
+
 <tr>
-<td colspan="2">
+<td width="50%" valign="top">
 
-### API & Database Development
+### 🗄️ Database Skills
 
-- CRUD Operations
-- HTTP Methods & Status Codes
+- MySQL
+- SQL Queries
+- Database Connectivity
+- Entity Mapping
+- Database Operations
+
+</td>
+<td width="50%" valign="top">
+
+### 🔗 API Development
+
+- RESTful Web Services
+- HTTP Methods
+- HTTP Status Codes
 - DTO and Entity Mapping
-- MySQL Database Integration
 - Request and Response Handling
-- API Documentation with Swagger
+- Swagger API Documentation
 
 </td>
 </tr>
@@ -105,77 +130,117 @@ Hello! I'm **Dikshith Katakam**, a third-year B.Tech Computer Science and Engine
 
 ## 🚀 Featured Projects
 
-### 1. Local Area Complaint Management System
+### 🏘️ 01. Local Area Complaint Management System
 
-**Technologies:** Java | Spring Boot | MySQL | REST APIs
+**Tech Stack:** Java | Spring Boot | MySQL | REST APIs
 
-- Developed a backend application for managing local area complaints.
-- Implemented complaint submission and retrieval functionalities.
-- Designed REST APIs for resident and area admin operations.
-- Implemented complaint status management.
+**Project Description:**
 
-### 2. Smart Bank Management System
+Developed a backend application to manage local area complaints and track their resolution status.
 
-**Technologies:** Java | Spring Boot | MySQL
+**Key Features:**
 
-- Developed a banking management application.
-- Worked on backend application functionality.
-- Focused on structured application development and database operations.
+- Developed a complaint management system to handle local area complaints.
+- Implemented Resident and Admin roles, enabling residents to submit complaints and administrators to manage them.
+- Developed complaint status update functionality, allowing residents to track complaint progress.
+- Designed REST APIs for complaint submission, retrieval and status management.
+
+**Core Modules:**
+- Resident Module
+- Admin Module
+- Complaint Management
+- Complaint Status Tracking
+
+**Technologies Used:** Java, Spring Boot, MySQL, REST APIs.
+
+---
+
+### 🏦 02. Smart Bank Management System
+
+**Tech Stack:** Java | Spring MVC | Hibernate | MySQL
+
+**Project Description:**
+
+Developed an online banking application to manage customer accounts, banking transactions, and loan applications.
+
+**Key Features:**
+
+- Developed an online banking application to manage customer accounts, banking transactions, and loan applications.
+- Implemented Customer and Admin modules with separate functionalities for account management and loan processing.
+- Developed fund transfer functionality using account numbers and a mini statement feature displaying the last 10 transactions.
+- Implemented loan application management, enabling customers to apply for loans and administrators to review, approve, or reject applications.
+
+**Core Modules:**
+- Customer Module
+- Admin Module
+- Account Management
+- Fund Transfer
+- Mini Statement
+- Loan Application Management
+
+**Technologies Used:** Java, Spring MVC, Hibernate, MySQL.
 
 ---
 
 <!-- ================= TOOLS ================= -->
 
-## 🔧 Tools & Technologies
+## 🔧 Tools & Development Environment
 
 <p align="left">
-<a href="https://git-scm.com/">
-<img src="https://skillicons.dev/icons?i=git" height="50" alt="Git"/>
+
+<a href="https://git-scm.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"/>
 </a>
-<a href="https://github.com/">
-<img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub"/>
+
+<a href="https://github.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/>
 </a>
-<a href="https://www.postman.com/">
-<img src="https://skillicons.dev/icons?i=postman" height="50" alt="Postman"/>
+
+<a href="https://www.postman.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=postman" height="48" alt="Postman"/>
 </a>
-<a href="https://www.eclipse.org/">
-<img src="https://skillicons.dev/icons?i=eclipse" height="50" alt="Eclipse"/>
+
+<a href="https://www.eclipse.org/" target="_blank">
+<img src="https://skillicons.dev/icons?i=eclipse" height="48" alt="Eclipse"/>
 </a>
-<a href="https://www.mysql.com/products/workbench/">
-<img src="https://skillicons.dev/icons?i=mysql" height="50" alt="MySQL"/>
+
+<a href="https://www.mysql.com/products/workbench/" target="_blank">
+<img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"/>
 </a>
+
 </p>
 
-**Additional Tools:** Swagger | MySQL Workbench
+**Additional Tools:**
+
+- Swagger – API Documentation and Testing
+- MySQL Workbench – Database Management
 
 ---
 
-<!-- ================= CONNECT ================= -->
+<!-- ================= CONNECT WITH ME ================= -->
 
 ## 🤝 Connect With Me
 
-<p align="center">
-
-<a href="https://github.com/katakamdikshith">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/katakamdikshith/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto: katakamdikshith@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
----
-
 <div align="center">
 
-### 💻 Code. Learn. Build. Repeat.
+<a href="https://github.com/katakamdikshith">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=katakamdikshith&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:YOUR-EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+### 💻 Code | Learn | Build | Repeat
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,100:00C6FF&height=100&section=footer" width="100%"/>
 
 </div>
+
+<!-- ================= END ================= -->
