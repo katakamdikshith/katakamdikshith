@@ -153,35 +153,6 @@ Developed a backend application to manage local area complaints and track their 
 
 **Technologies Used:** Java, Spring Boot, MySQL, REST APIs.
 
----
-
-### 🏦 02. Smart Bank Management System
-
-**Tech Stack:** Java | Spring MVC | Hibernate | MySQL
-
-**Project Description:**
-
-Developed an online banking application to manage customer accounts, banking transactions, and loan applications.
-
-**Key Features:**
-
-- Developed an online banking application to manage customer accounts, banking transactions, and loan applications.
-- Implemented Customer and Admin modules with separate functionalities for account management and loan processing.
-- Developed fund transfer functionality using account numbers and a mini statement feature displaying the last 10 transactions.
-- Implemented loan application management, enabling customers to apply for loans and administrators to review, approve, or reject applications.
-
-**Core Modules:**
-- Customer Module
-- Admin Module
-- Account Management
-- Fund Transfer
-- Mini Statement
-- Loan Application Management
-
-**Technologies Used:** Java, Spring MVC, Hibernate, MySQL.
-
----
-
 <!-- ================= TOOLS ================= -->
 
 ## 🔧 Tools & Development Environment
